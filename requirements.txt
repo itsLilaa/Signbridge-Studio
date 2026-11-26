@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+requests
+openai
+numpy<2
+scipy
+opencv-python-headless<4.12
+faster-whisper

@@ -1,0 +1,13 @@
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+output/
+*.mp4
+*.wav
+*.sqlite3
+*.db
+*.backup
+SignBridge/Pose/
